@@ -21,7 +21,7 @@ A simple Automated Teller Machine (ATM) application built in C++. This project d
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/abdallah-ne/ATM-CPP.git
+   git clone https://github.com/B0DA11/ATM-CPP.git
    cd ATM-CPP
    ```
 
